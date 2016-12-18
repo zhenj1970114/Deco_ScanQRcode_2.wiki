@@ -5,7 +5,7 @@ In Deco, the user starts with **scanning the QR code** online or offline to get 
 
 ### Screenshots
 
-![](https://github.com/zhenj1970114/Deco_ScanQRcode_2/images/1_ScanQRcode.PNG)
+<img src = "https://github.com/zhenj1970114/Deco_ScanQRcode_2/blob/master/images/1_ScanQRcode.PNG" width = 150px height = 266px ></img>
 
 
 
